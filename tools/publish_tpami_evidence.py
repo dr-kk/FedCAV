@@ -44,7 +44,7 @@ def main():
     entries = {}
     with zipfile.ZipFile(args.archive) as z:
         for info in z.infolist():
-            if info.is_dir():
+            if info.is_dir() or info.filename.endswith("\\"):
                 continue
             # PowerShell Compress-Archive on Windows stores backslash separators.
             name = info.filename.replace("\\", "/")
