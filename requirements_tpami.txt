@@ -1,0 +1,7 @@
+# FedCAV-T research source dependencies (historical version lock unavailable)
+numpy
+torch
+transformers
+opencv-python
+scikit-learn
+tqdm
