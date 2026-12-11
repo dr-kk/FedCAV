@@ -132,3 +132,14 @@ If this repository supports your research, please cite the associated FedCAV man
 
 Research reproducibility artifacts. Experimental outcomes should be interpreted according to their specific configurations, datasets and evaluation protocols.
 
+
+
+## December 2026 TPAMI reproducibility package
+
+The [TPAMI reproducibility guide](docs/TPAMI_REPRODUCIBILITY.md) documents the five-client UCF101/HMDB51 settings, full/state-free training scripts, specialized FedProto control, evaluation-unit differences, and how to publish the archived source and CSV evidence. The [December 11 experiment summary](docs/TPAMI_experimental_summary_2026-12-11.md) includes signed forgetting and multi-seed results.
+
+**Code:** [Full](scripts/fedcav_t_full.py) · [Constant-State](scripts/fedcav_t_constant_state.py) · [Model](scripts/fedcav_t_model_v3.py) · [FedProto](scripts/e16_fedproto_video_ready.py)
+
+**Archive publisher:** [tools/publish_tpami_evidence.py](tools/publish_tpami_evidence.py), which places 4 original source files and 287 CSVs under `reproducibility/TPAMI_2026-12-11/` after checking source hashes. The bulk original-output archive must be pushed from the user's system; see the guide. Unpinned import packages are listed in [requirements_tpami.txt](requirements_tpami.txt).
+
+These source and result assets do **not** establish exact historical environment, sample split, or checkpoint provenance where manifests are absent.
