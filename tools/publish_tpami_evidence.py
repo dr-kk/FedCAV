@@ -96,7 +96,7 @@ def main():
         index.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         # Keep original captured source in a separate provenance directory.
         # Canonical scripts/ are maintained separately in the repository.
-        run("git", "add", BUNDLE, cwd=root)
+        run("git", "add", "-f", BUNDLE, cwd=root)
         status = subprocess.check_output(["git", "status", "--porcelain"], cwd=root, text=True)
         if not status.strip():
             print("No changes; GitHub already has this evidence.")
