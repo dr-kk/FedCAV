@@ -1,0 +1,2 @@
+clients,alpha,stages,lambda_replay,replay_batch,mu_prox,drift_gamma,drift_beta,drift_scale,mu_min,mu_max,final_avg_accuracy,final_avg_macro_f1,avg_forgetting_pp,bwt_pp,prototype_memory_mib
+5,0.5,5,1.0,32,0.1,25.0,0.9,1000.0,0.02,0.5,44.43636363636364,51.84617164295429,0.7196969696969688,7.242424242424242,1.494140625

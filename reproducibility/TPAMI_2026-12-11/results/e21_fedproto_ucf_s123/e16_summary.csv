@@ -1,0 +1,2 @@
+clients,alpha,seed,proto_lambda,final_avg_accuracy,final_avg_f1,avg_forgetting,bwt,prototype_classes
+5,0.5,123,1.0,32.17162048728689,30.936029443409403,18.868024690985536,-18.868024690985536,101
