@@ -1,0 +1,10 @@
+dataset,method,seeds,accuracy_mean_pct,accuracy_sd_pct,macro_f1_mean_pct,macro_f1_sd_pct,signed_forgetting_mean_pp,signed_forgetting_sd_pp,bwt_mean_pp,bwt_sd_pp,evaluation_notes
+UCF101,Full-FedCAV-T,"42;123;2026",78.5727,2.5743,82.1356,2.7078,4.0615,0.9777,8.8795,0.2203,aggregated-global-model
+UCF101,Constant-State,"42;123;2026",78.4389,2.5380,82.0672,2.7077,4.4687,1.1658,8.3954,0.3733,aggregated-global-model
+UCF101,FedProto-adapted-E21,"42;123;2026",31.296,0.942,29.781,1.095,19.792,1.613,-19.792,1.613,unweighted-mean-client-model-metrics-not-directly-equivalent
+HMDB51,Full-FixedMu,"42;123;3407",46.287,1.795,54.496,2.771,2.955,0.787,5.606,1.363,global-model
+HMDB51,E1-FixedMu,"42;123;3407",49.176,1.916,57.170,2.326,1.227,2.349,11.899,1.855,global-model
+HMDB51,FedProx-Replay,"42;123;3407",40.982,0.958,48.879,2.091,-0.972,0.503,6.199,1.893,global-model
+HMDB51,FedAvg-Aligned,"42;123;3407",28.398,1.998,33.924,1.499,19.045,2.382,-19.045,2.382,alignment-further-audit-needed
+HMDB51,FedProx-Aligned,"42;123;3407",27.861,1.776,33.484,1.201,18.646,2.021,-18.646,2.021,alignment-further-audit-needed
+HMDB51,Full-Fixed-Corrected,"42;123;3407",45.642,1.575,54.030,2.567,1.980,1.329,7.106,1.272,global-model
